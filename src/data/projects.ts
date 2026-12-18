@@ -11,6 +11,7 @@ export interface Project {
   github?: string
   backendGithub?: string
   googlePlay?: string
+  appStore?: string
   role: string
   reviewNote?: string
   architecture: string[]
@@ -80,6 +81,7 @@ export const projects: Project[] = [
     stack: ['React Native', 'Expo', 'TypeScript', 'SQLite'],
     github: 'https://github.com/Bible-Translation-Tools/BIEL-mobile-app',
     googlePlay: 'https://play.google.com/store/apps/details?id=org.bibletranslationtools.biel',
+    appStore: 'https://apple.co/4ASETVt',
     role: 'Owned and built the app end to end, including its architecture, Scripture reader, offline downloads, and audio playback.',
     architecture: ['Expo reader', 'API / local fallback', 'SQLite + files'],
     sections: [

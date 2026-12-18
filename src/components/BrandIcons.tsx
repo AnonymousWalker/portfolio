@@ -1,5 +1,8 @@
 import type { SVGProps } from 'react'
 type IconProps = SVGProps<SVGSVGElement> & { size?: number }
+export function AppStore({ size = 22, ...props }: IconProps) {
+  return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}><path d="M17.05 12.54c.03 3.06 2.69 4.08 2.72 4.09-.02.07-.43 1.47-1.42 2.92-.86 1.26-1.75 2.51-3.16 2.54-1.39.03-1.84-.83-3.43-.83s-2.09.8-3.4.86c-1.36.05-2.39-1.36-3.26-2.62-1.77-2.56-3.12-7.23-1.3-10.39a5.03 5.03 0 0 1 4.25-2.6c1.34-.03 2.61.9 3.43.9.82 0 2.35-1.11 3.96-.95.68.03 2.6.27 3.83 2.08-.1.06-2.29 1.34-2.26 3.99ZM14.44 4.77c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.27.69-3.01 1.56-.66.77-1.25 2-1.09 3.17 1.15.09 2.31-.59 3.03-1.45Z" /></svg>
+}
 export function GooglePlay({ size = 22, ...props }: IconProps) {
   return <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" {...props}><path fill="#4285f4" d="M4 2v20l10-10Z" /><path fill="#34a853" d="m4 2 12 7-2 3Z" /><path fill="#fbbc04" d="m16 9 5 3-5 3-2-3Z" /><path fill="#ea4335" d="m4 22 10-10 2 3Z" /></svg>
 }

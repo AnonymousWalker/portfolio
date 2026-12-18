@@ -21,7 +21,7 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['iPhone 13'], defaultBrowserType: 'chromium' } },
   ],
   webServer: {
-    command: 'npm run preview -- --port 4173 --strictPort',
+    command: 'pnpm run preview --port 4173 --strictPort',
     env: { VITE_BASE_PATH: process.env.PLAYWRIGHT_BASE_PATH || '/' },
     url: previewUrl,
     reuseExistingServer: !process.env.CI,

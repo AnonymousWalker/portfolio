@@ -50,6 +50,7 @@ test('renders the selected projects, real links, and responsive sections', async
   await expect(page.getByRole('img', { name: 'Senzy mobile dashboard showing a simulated balance, Activity, Funding, Profile, and the Pay form' })).toBeVisible()
   for (const name of ['AI Document Translation', 'BIEL Mobile App', 'ATS System', 'Greek Room', 'Senzy']) await expect(cards.getByRole('heading', { name, exact: true })).toBeVisible()
   await expect(page.getByRole('link', { name: 'BIEL Mobile App on GitHub' })).toHaveAttribute('href', 'https://github.com/Bible-Translation-Tools/BIEL-mobile-app')
+  await expect(page.getByRole('link', { name: 'BIEL Mobile App on the App Store' })).toHaveAttribute('href', 'https://apple.co/4ASETVt')
   await expect(page.getByRole('link', { name: 'Greek Room on GitHub' })).toHaveAttribute('href', 'https://github.com/WycliffeAssociates/greek-room/tree/aw/dev/pipeline-worker')
   await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0)
   await expect(page.getByRole('button', { name: 'Contact by email' })).toBeVisible()
